@@ -1,0 +1,141 @@
+Build a production-ready SaaS web application called "PRISM PRO".
+
+PRISM PRO is an AI-powered product image enhancement platform that transforms ordinary product photos into premium, studio-quality visuals in seconds.
+
+The brand identity must feel:
+- Dark theme
+- Premium
+- Modern SaaS
+- Minimal
+- Luxury but tech-focused
+Primary colors: Matte black (#0f0f0f), deep charcoal, subtle prism gradient accents (soft rainbow glow), optional gold highlights for premium elements.
+
+------------------------------------
+CORE FUNCTIONALITY
+------------------------------------
+
+1. User Authentication
+- Sign up
+- Login
+- Secure session management
+- Free & Pro account roles
+
+2. Image Upload System
+- Drag & drop upload
+- File preview
+- File size validation
+- Supported formats: JPG, PNG, WEBP
+
+3. AI Processing Simulation (for MVP)
+Simulate:
+- Background removal
+- Lighting enhancement
+- Shadow generation
+- Reflection effect
+- Style application
+
+Structure backend so real AI APIs can be plugged in later.
+
+4. Style Presets
+Include selectable premium styles:
+- Black Luxury Studio
+- White Minimal Ecommerce
+- Marble Premium
+- Golden Glow
+- Soft Instagram Lifestyle
+
+5. Before / After Slider Component
+Interactive comparison slider for image transformation preview.
+
+6. Export Options
+- Instagram Square (1080x1080)
+- Story (1080x1920)
+- Website Product (1200x1200)
+- Transparent PNG
+- HD download (Pro only)
+- Watermark for Free users
+
+------------------------------------
+DASHBOARD FEATURES
+------------------------------------
+
+- Clean SaaS sidebar navigation
+- Upload history
+- Usage counter (e.g., 3 free generations/day)
+- Subscription plan page
+- Upgrade to Pro button
+- Settings (Brand kit section)
+
+------------------------------------
+PRO FEATURES (UI + Logic Stub)
+------------------------------------
+
+- Bulk upload (multiple files)
+- Brand Kit settings:
+    - Brand color
+    - Logo watermark upload
+    - Default style preference
+- No watermark
+- Unlimited exports
+
+------------------------------------
+TECH STACK
+------------------------------------
+
+Frontend:
+- React
+- Vite
+- TailwindCSS
+- Framer Motion for smooth animations
+
+Backend:
+- Express
+- Node.js
+- SQLite (for MVP)
+
+Architecture must be clean and scalable.
+Use proper folder structure (client/server separation if needed).
+
+------------------------------------
+UI REQUIREMENTS
+------------------------------------
+
+- Dark premium dashboard layout
+- Soft glow hover effects
+- Smooth transitions
+- Modern typography
+- Clean spacing
+- Professional SaaS look (not childish)
+- Hero landing page with strong headline:
+  "Transform Product Photos Into Premium Visuals."
+
+Include:
+- Pricing section
+- Feature section
+- Testimonials mock
+- Call-to-action buttons
+
+------------------------------------
+MONETIZATION LOGIC
+------------------------------------
+
+Free Plan:
+- 3 images per day
+- Watermark applied
+- Standard resolution
+
+Pro Plan:
+- Unlimited
+- HD
+- No watermark
+- Bulk upload
+- Brand Kit access
+
+------------------------------------
+IMPORTANT
+------------------------------------
+
+Code must be clean, modular, and realistic.
+No placeholder junk UI.
+Build like a real startup product.
+Structure it so real AI APIs can easily be integrated later.
